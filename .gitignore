@@ -2,3 +2,5 @@
 .vscode/
 src/secrets.h
 src/spotify_app.h
+.cache/
+.DS_Store

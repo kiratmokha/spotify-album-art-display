@@ -10,10 +10,10 @@
 #include "settings.h"
 
 // Where Spotify sends you after logging in: the small "bounce" page on
-// GitHub Pages (tools/login_page/index.html), which sends you straight on
+// GitHub Pages (docs/index.html), which sends you on
 // to the display. Must match the Redirect URI in your app's settings on
 // developer.spotify.com exactly, including the "/" at the end.
-const char* REDIRECT_URI = "https://kiratmokha.github.io/album-art-display-login/";
+const char* REDIRECT_URI = "https://kiratmokha.github.io/spotify-album-art-display/";
 
 // The same address, "URL-encoded" (special characters swapped for %xx codes)
 // so it can be put inside another web address.
